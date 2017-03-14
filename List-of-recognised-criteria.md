@@ -157,9 +157,23 @@ placed on your action bar so that it may be checked for the global
 cooldown. It does not have to be on a visible action bar. For each
 class, the actions are as follows:
 
-Rogue: Sinister StrikeDruid: Mark of the WildHunter: Track BeastsPriest:
-Power Word: FortitudeWarrior: Battle ShoutMage: Frost ArmorWarlock:
-Demon SkinShaman: Rockbiter WeaponPaladin: Seal of Righteousness
+- Rogue: Sinister Strike
+
+- Druid: Mark of the Wild
+
+- Hunter: Track Beasts
+
+- Priest: Power Word: Fortitude
+
+- Warrior: Battle Shout
+
+- Mage: Frost Armor
+
+- Warlock: Demon Skin
+
+- Shaman: Rockbiter Weapon
+
+- Paladin: Seal of Righteousness
 
 **Note 9**: The <UnitId> can be any valid UnitId sequence as described
 in <http://www.wowwiki.com/UnitId>. For example, player, pet,
