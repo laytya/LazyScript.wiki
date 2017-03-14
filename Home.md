@@ -143,7 +143,7 @@ LazyScript is also able to check how many applications of a buff or
 debufff there are. After prying out that by "few" they mean "at least
 3", you can add something like this to the top of your form:
 ```
-	stopAll-ifTargetHasDebuff&lt;3=sunder
+	stopAll-ifTargetHasDebuff<3=sunder
 ```
 Tutorial 5: Multi-tasking
 =========================
